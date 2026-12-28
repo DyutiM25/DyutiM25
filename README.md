@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Dyuti Mengji, software engineer. Backend, cloud and AI.">
+  <img src="banner.svg" width="100%" alt="Dyuti Mengji, software engineer. Backend, cloud and AI.">
 </p>
 
 <p align="center">
-  <a href="https://mengjidyuti.vercel.app"><img src="assets/portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;
-  <a href="https://linkedin.com/in/mengjidyuti"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:mengjidyuti.us@gmail.com"><img src="assets/email.svg" height="34" alt="Email"></a>
+  <a href="https://mengjidyuti.vercel.app"><img src="portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;
+  <a href="https://linkedin.com/in/mengjidyuti"><img src="linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:mengjidyuti.us@gmail.com"><img src="email.svg" height="34" alt="Email"></a>
 </p>
 
 Hi, I'm Dyuti! I like building the parts of an app you don't see: APIs, queues, data pipelines, and lately the AI bits that sit on top of them.
