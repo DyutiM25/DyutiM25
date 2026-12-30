@@ -7,7 +7,9 @@
   <a href="https://linkedin.com/in/mengjidyuti"><img src="linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:mengjidyuti.us@gmail.com"><img src="email.svg" height="34" alt="Email"></a>
 </p>
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DyutiM25&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views">
+</p>
 Hi, I'm Dyuti! I like building the parts of an app you don't see: APIs, queues, data pipelines, and lately the AI bits that sit on top of them.
 
 I have an MS in Computer Science from Arizona State (3.9 GPA, New American University Merit Scholar). Previously I was a back-end developer at Mystic Die, a game dev startup, and a software engineer intern at Dark Alpha Capital, where I worked on data pipelines and internal tools. I'm also a research aide at ASU, working on AI tools and automation, and I've co-authored a paper on multimodal deep learning.
